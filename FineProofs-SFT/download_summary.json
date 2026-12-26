@@ -1,0 +1,70 @@
+{
+  "dataset": "lm-provers/FineProofs-SFT",
+  "config": "default",
+  "split": "train",
+  "rows": 4281,
+  "unique_problems": 4281,
+  "columns": [
+    "problem",
+    "reasoning_content",
+    "proof",
+    "category",
+    "competition",
+    "gemini-3-pro-grade",
+    "qwen3-4b-thinking-reward@128",
+    "source",
+    "messages"
+  ],
+  "compression": "gzip",
+  "shards": [
+    {
+      "path": "FineProofs-SFT/train-00000-of-00008.parquet",
+      "rows": 535,
+      "bytes": 25054028,
+      "mb": 23.89
+    },
+    {
+      "path": "FineProofs-SFT/train-00001-of-00008.parquet",
+      "rows": 535,
+      "bytes": 29185422,
+      "mb": 27.83
+    },
+    {
+      "path": "FineProofs-SFT/train-00002-of-00008.parquet",
+      "rows": 535,
+      "bytes": 25210929,
+      "mb": 24.04
+    },
+    {
+      "path": "FineProofs-SFT/train-00003-of-00008.parquet",
+      "rows": 535,
+      "bytes": 22837478,
+      "mb": 21.78
+    },
+    {
+      "path": "FineProofs-SFT/train-00004-of-00008.parquet",
+      "rows": 535,
+      "bytes": 24682742,
+      "mb": 23.54
+    },
+    {
+      "path": "FineProofs-SFT/train-00005-of-00008.parquet",
+      "rows": 535,
+      "bytes": 30986097,
+      "mb": 29.55
+    },
+    {
+      "path": "FineProofs-SFT/train-00006-of-00008.parquet",
+      "rows": 535,
+      "bytes": 23684138,
+      "mb": 22.59
+    },
+    {
+      "path": "FineProofs-SFT/train-00007-of-00008.parquet",
+      "rows": 536,
+      "bytes": 19851248,
+      "mb": 18.93
+    }
+  ],
+  "total_bytes": 201492082
+}

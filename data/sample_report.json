@@ -1,0 +1,40 @@
+{
+  "seed": 42,
+  "per_category": 64,
+  "source_rows": 4281,
+  "usamo_2025_2026_removed": 0,
+  "usamo_2025_2026_indices": [],
+  "eligible_counts": {
+    "Algebra": 644,
+    "Combinatorics": 813,
+    "Geometry": 1011,
+    "Number Theory": 1132
+  },
+  "sampled_counts": {
+    "Algebra": 64,
+    "Combinatorics": 64,
+    "Geometry": 64,
+    "Number Theory": 64
+  },
+  "total_sampled": 256,
+  "unique_problems": 256,
+  "duplicate_problems": 0,
+  "category_counts": {
+    "Algebra": 64,
+    "Combinatorics": 64,
+    "Geometry": 64,
+    "Number Theory": 64
+  },
+  "files": {
+    "data.parquet": {
+      "path": "data/data.parquet",
+      "bytes": 11595111,
+      "mb": 11.06
+    },
+    "data.jsonl": {
+      "path": "data/data.jsonl",
+      "bytes": 45648386,
+      "mb": 43.53
+    }
+  }
+}
